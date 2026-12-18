@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Wonogiri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <!-- Header - (bagian atas untuk menampilkan judul dan navigasi)-->
+    <!-- Navbar - (bagian atas untuk navigasi fitur)-->
+    <header class="navbar">
+        <div class="brand">Pesona Wonogiri</div>
+        <nav class="nav-links">
+            <a href="#beranda">Beranda</a>
+            <a href="#kategori">Kategori Wisata</a>
+            <a href="#destinasi">Destinasi Unggulan</a>
+            <a href="#lokasi">Lokasi</a>
+            <a href="#jelajah">Jelajahi Sekarang</a>
+        </nav>
+    </header>
+
+    <!-- Main Content - (bagian utama untuk menampilkan konten)-->
+    <main>
+        <!-- Hero Section - (menampilkan halaman utama situs)-->
+        <!-- menampilkan marketing singkat dan CTA untuk memancing tindakan pengguna-->
+        <section class="hero" id="beranda">
+            <h1>Satu Akhir Pekan, Banyak Cerita Di Wonogiri</h1>
+            <p>Dari bukit sejuk sampai sudut tenang yang belum ramai - Pas buat kabur sebentar dari rutinitas</p>
+            <a href="#kategori">Jelajahi Destinasi</a>
+            <a href="#lokasi">Lokasi Menuju Wonogiri</a>
+        </section>
+
+
+
+        <!-- bagan jenis wisata: mau wisata alam, budaya, kuliner-->
+        <section class="jenis_wisata" id="kategori">
+            <h2>Kategori Wisata</h2>
+            <p>Temukan berbagai kategori wisata yang tersedia di Wonogiri.</p>
+
+            <!-- Tombol Filter - (ya buat milih jenis destinasi wisata nya, mau wisata apa.)-->
+            <div class="filter-buttons">
+                <button class="filter-btn" data-filter="semua">Semua</button>
+                <button class="filter-btn" data-filter="alam">Wisata Alam</button>
+                <button class="filter-btn" data-filter="budaya">Wisata Budaya</button>
+                <button class="filter-btn" data-filter="kuliner">Wisata Kuliner</button>
+            </div>
+
+
+
+            <!-- Wadah Kartu Wisata (Hand) -->
+
+
+
+            <!-- Wisata Alam-->
+            <div class="cards">
+                
+                <!-- Kartu 1 -->
+                <article class="card" data-category="alam">
+
+                    <!-- KOTAK ATAS: Khusus Gambar & Label -->
+                    <div class="card-image">
+                        <img src="https://asset.kompas.com/crops/tsagzlvs7OlR6c06AKojQin_dd8=/0x0:1800x1200/1200x800/data/photo/2024/01/27/65b5229440479.jpg" alt="Waduk Gajah Mungkur">
+                        <span class="badge">Wisata Alam</span>
+                    </div>
+
+                    <!-- KOTAK BAWAH: Khusus Teks & Tombol -->
+                    <div class="card-content">
+                        <h3>Waduk Gajah Mungkur</h3>
+                        <p>Waduk ikonik seluas 8.800 hektare dengan pemandangan perairan tenang, wahana jembatan kaca, serta wisata perahu.</p>
+                        <p class="lokasi-teks">📍 Desa Sendang, Kec. Wonogiri, Kab. Wonogiri</p>
+                        <a href="https://maps.app.goo.gl/A3kZLcz2GmpZDZNbA" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Kartu 2 -->
+                <article class="card" data-category="alam">
+                    <div class="card-image">
+                        <img src="https://asset.kompas.com/crops/3YjK7XpC_Xi72ppdxYTHq37nCEM=/0x3:800x536/1200x800/data/photo/2018/12/05/2323406699.jpg" alt="Pantai Nampu">
+                        <span class="badge">Wisata Alam</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Pantai Nampu</h3>
+                        <p>Pantai berpasir putih bersih dengan hamparan batu karang eksotis dan deburan ombak Samudra Hindia.</p>
+                        <p class="lokasi-teks">📍 Dusun Dringo, Desa Gunturharjo, Kec. Paranggupito, Kab. Wonogiri</p>
+                        <a href="https://maps.app.goo.gl/pXewfaaoocHH3k1KA" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+                
+                <!-- Kartu 3 -->
+                 <article class="card" data-category="alam">
+
+                    <div class="card-image">
+                        <img src="https://asset.kompas.com/crops/wb9W67T0JuSOd7HlQ4GkLyqtsiE=/0x0:1800x1200/1200x800/data/photo/2025/04/25/680b71a2c2624.jpg" alt="Bukit Cumbri">
+                        <span class="badge">Wisata Alam</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Bukit Cumbri</h3>
+                        <p>Spot pendakian ringan di ketinggian 638 mdpl yang terkenal dengan pemandangan lautan awan saat matahari terbit.</p>
+                        <p class="lokasi-teks">📍 Desa Kepyar, Kec. Purwantoro, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/fFVV1RNNsx2ckLAu5" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+
+                </article>
+
+                <!-- Kartu 4 -->
+                <article class="card" data-category="alam">
+
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRuQtekoBMEGor2659aD-7pL4k7R1DciEuxrk-s7zowdhlzZhGa-CYzU&s=10" alt="Air Terjun Girimanik">
+                        <span class="badge">Wisata Alam</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Air Terjun Girimanik</h3>
+                        <p>Kawasan sejuk di lereng selatan Gunung Lawu yang memiliki tiga air terjun alami sekaligus.</p>
+                        <p class="lokasi-teks">📍 Desa Setren, Kec. Slogohimo, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/BdsAwbSP6E4R9yHG8" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+
+                </article>
+
+
+ 
+                <!-- Wisata Budaya -->
+                 <!-- Kartu 5 -->
+                <article class="card" data-category="budaya">
+
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpcbPehhnw79MIq2n_SMYh0nkENwKl2oRLeuZqvpSKU_CJ3DekbSKSdLKO&s=10" alt="Museum Karst Indonesia">
+                        <span class="badge">Wisata Budaya</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Museum Karst Indonesia</h3>
+                        <p>Museum karst terbesar di Asia Tenggara yang menyimpan edukasi sejarah manusia purba dan ekosistem pegunungan kapur.</p>
+                        <p class="lokasi-teks">📍 Desa Gebangharjo, Kec. Pracimantoro, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/Nymwsrk1CbBtJ8AZ9" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Kartu 6 -->
+                <article class="card" data-category="budaya">
+
+                    <div class="card-image">
+                        <img src="https://madosijateng.com/uploads/202610100707115844-kampung-wayang-desa-kepuhsari-kecamatan-manyaran-kabupaten-wonogiri-selasa-7112023-1_43.jpeg" alt="Kampung Wayang Kepuhsari">
+                        <span class="badge">Wisata Budaya</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Kampung Wayang Kepuhsari</h3>
+                        <p>Desa wisata edukasi tempat wisatawan bisa melihat langsung proses pembuatan wayang kulit oleh perajin lokal.</p>
+                        <p class="lokasi-teks">📍 Desa Kepuhsari, Kec. Manyaran, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/rEH8JNxJTHxdXsuD9" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Kartu 7 -->
+                <article class="card" data-category="budaya">
+
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkUdXWdTx6jfYgYSkHIZXuf3nZfSskieMhayuyqFUi0g3TcEjI62IBzJhi&s=10" alt="Kahyangan Dlepih">
+                        <span class="badge">Wisata Budaya</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Kahyangan Dlepih</h3>
+                        <p>Petilasan bersejarah dan spiritual yang asri dengan aliran sungai jernih serta suasana adat Jawa yang kental.</p>
+                        <p class="lokasi-teks">📍 Desa Dlepih, Kec. Tirtomoyo, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/24miJpMAJxzWU5xq7" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- kartu 8 -->
+                <article class="card" data-category="budaya">
+
+                    <div class="card-image">
+                        <img src="https://disarpus.wonogirikab.go.id/uploads/manual/2026/07/monumen-bedol-desa-1783739155-18fd33.webp" alt="Monumen Bedol Desa">
+                        <span class="badge">Wisata Budaya</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Monumen Bedol Desa</h3>
+                        <p>Monumen patung bersejarah yang dibangun untuk mengenang pengorbanan warga dalam pembangunan Waduk Gajah Mungkur.</p>
+                        <p class="lokasi-teks">📍 Desa Giripurwo, Kec. Selogiri, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/qK2LE5QmiAHoVLoz6" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+
+
+
+                <!-- Wisata Kuliner -->
+                <!-- Kartu 9 -->
+                <article class="card" data-category="kuliner">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx9zQX41HnA4Ksnoa8CnIl1yPW9f8sLLuunH7YqSyqidmvJGZSUiWuYdZN&s=10" alt="Pondok Makan Tebing Grenjengan">
+                        <span class="badge">Wisata Kuliner</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Pondok Makan Tebing Grenjengan</h3>
+                        <p>Rumah makan bernuansa tradisional Jawa di tepi tebing dengan menu andalan sego tiwul, nasi bancakan, dan nila bakar.</p>
+                        <p class="lokasi-teks">📍 Dusun Jajar, Desa Sendang, Kec. Wonogiri, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/xUGYYQnpFGSuqvj37" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Kartu 10 -->
+                <article class="card" data-category="kuliner">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRqHg_5fCb455oVs4dYhQi_srlQoRgHQ-2aMhCRJVkBzmSTGNr6P8W3P8&s=10" alt="RM Pak Glinding">
+                        <span class="badge">Wisata Kuliner</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>RM Pak Glinding</h3>
+                        <p>Kuliner legendaris di pinggir waduk yang menyajikan olahan ikan nila, gurame bakar, dan sambal wader segar.</p>
+                        <p class="lokasi-teks">📍 Jl. Raya Wonogiri–Pracimantoro Km. 7, Sendang, Kec. Wonogiri, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/s3yd3kCe5L3K6i2z8" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Kartu 11 -->
+                <article class="card" data-category="kuliner">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOF-tgFT0Lo5KD10A8lWwrUkqWcQ3bCBVn1hC9yVlYCw&s" alt="Bakso Titoti Wonogiri">
+                        <span class="badge">Wisata Kuliner</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Bakso Titoti Wonogiri</h3>
+                        <p>Kedai bakso urat legendaris asli Wonogiri dengan kuah kaldu sapi gurih yang sudah terkenal luas.</p>
+                        <p class="lokasi-teks">📍 Jl. Raya Wonogiri-Ponorogo, Kec. Ngadirojo, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/MQAxk4wftqDdHz4A8" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Kartu 12 -->
+                <article class="card" data-category="kuliner">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX5cus3cpn1T38vmjcl4KB8eh9IcTTOu4ol9G29syZYA&s" alt="Pindang Kambing Mbok Sinem">
+                        <span class="badge">Wisata Kuliner</span>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Pindang Kambing Mbok Sinem</h3>
+                        <p>Kuliner otentik khas Wonogiri berupa olahan daging kambing berbumbu rempah kental yang dibungkus daun jati.</p>
+                        <p class="lokasi-teks">📍 Sanggrahan, Ngadirojo Kidul, Kec. Ngadirojo, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/9wuXsxw3MepHU9e97" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+
+
+        <!-- Destinasi Unggulan -->
+        <section class="destinasi-unggulan" id="destinasi">
+            <h2>Destinasi Unggulan</h2>
+            <p>Kombinasi wisata ikonik dan kuliner tepi waduk paling favorit di Wonogiri.</p>
+
+            <div class="cards">
+                <!-- Unggulan 1: Waduk Gajah Mungkur -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://asset.kompas.com/crops/tsagzlvs7OlR6c06AKojQin_dd8=/0x0:1800x1200/1200x800/data/photo/2024/01/27/65b5229440479.jpg" alt="Waduk Gajah Mungkur">
+                        <span class="badge">Wisata Alam</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Waduk Gajah Mungkur</h3>
+                        <p>Waduk ikonik seluas 8.800 hektare dengan pemandangan perairan tenang, wahana jembatan kaca, serta wisata perahu.</p>
+                        <p class="lokasi-teks">📍 Desa Sendang, Kec. Wonogiri, Kab. Wonogiri</p>
+                        <a href="https://maps.app.goo.gl/A3kZLcz2GmpZDZNbA" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Unggulan 2: Pondok Makan Tebing Grenjengan -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx9zQX41HnA4Ksnoa8CnIl1yPW9f8sLLuunH7YqSyqidmvJGZSUiWuYdZN&s=10" alt="Pondok Makan Tebing Grenjengan">
+                        <span class="badge">Wisata Kuliner</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Pondok Makan Tebing Grenjengan</h3>
+                        <p>Rumah makan bernuansa tradisional Jawa di tepi tebing dengan menu andalan sego tiwul, nasi bancakan, dan nila bakar.</p>
+                        <p class="lokasi-teks">📍 Dusun Jajar, Desa Sendang, Kec. Wonogiri, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/xUGYYQnpFGSuqvj37" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+
+                <!-- Unggulan 3: RM Pak Glinding -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRqHg_5fCb455oVs4dYhQi_srlQoRgHQ-2aMhCRJVkBzmSTGNr6P8W3P8&s=10" alt="RM Pak Glinding">
+                        <span class="badge">Wisata Kuliner</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>RM Pak Glinding</h3>
+                        <p>Kuliner legendaris di pinggir waduk yang menyajikan olahan ikan nila, gurame bakar, dan sambal wader segar.</p>
+                        <p class="lokasi-teks">📍 Jl. Raya Wonogiri–Pracimantoro Km. 7, Sendang, Kec. Wonogiri, Kab. Wonogiri.</p>
+                        <a href="https://maps.app.goo.gl/s3yd3kCe5L3K6i2z8" target="_blank" rel="noopener noreferrer" class="btn-maps">Lihat di Google Maps</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Bagian Lokasi & Rute -->
+        <section class="lokasi-section" id="lokasi">
+            <h2>Lokasi & Akses Menuju Wonogiri</h2>
+            <p>Terletak sekitar 32 km di sebelah selatan Kota Solo, Kabupaten Wonogiri mudah dijangkau dengan kendaraan pribadi maupun transportasi umum.</p>
+
+            <div class="lokasi-info">
+                <div class="rute-box">
+                    <h3>Pilihan Rute Perjalanan</h3>
+                    <ul>
+                        <li><strong>Kendaraan Pribadi:</strong> Lewat jalur utama Solo – Sukoharjo – Wonogiri kota (waktu tempuh sekitar 45–60 menit).</li>
+                        <li><strong>Kereta Api Perintis:</strong> Naik KA Batara Kresna dari Stasiun Purwosari (Solo) langsung turun di Stasiun Wonogiri.</li>
+                        <li><strong>Bus Antar Kota:</strong> Tersedia bus jurusan Wonogiri dari Terminal Tirtonadi Solo setiap hari.</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/qcsuBaWk7fVKsWKK9" target="_blank" rel="noopener noreferrer" class="btn-maps">Buka Wilayah Wonogiri di Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Jelajahi Sekarang (Ajakan Akhir / CTA) -->
+        <section class="jelajah-section" id="jelajah">
+            <h2>Siap Jelajahi Pesona Wonogiri?</h2>
+            <p>Mulai rencanakan perjalanan akhir pekanmu dari wisata alam, situs budaya, hingga kuliner legendaris tepi waduk.</p>
+            <a href="#kategori" class="btn-cta">Pilih Kategori Wisata</a>
+            <a href="#beranda" class="btn-sekunder">Kembali ke Atas</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Pesona Wonogiri. Panduan Wisata & Kuliner Kabupaten Wonogiri, Jawa Tengah.</p>
+    </footer>
+</body>
+</html>

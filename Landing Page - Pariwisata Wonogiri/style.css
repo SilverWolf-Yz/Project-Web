@@ -1,0 +1,336 @@
+/* Reset dasar biar jarak & ukuran konsisten di semua browser */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: #f8faf9;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #e2e8e5;
+    padding: 16px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.brand {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #0f766e;
+    letter-spacing: -0.02em;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.nav-links a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #334e48;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #0f766e;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    min-height: 75vh;
+    padding: 80px 6%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
+    color: #ffffff;
+    /* Lapisan gelap tipis + foto background (ganti path sesuai file kamu) */
+    background-image:
+        linear-gradient(rgba(15, 23, 21, 0.55), rgba(15, 23, 21, 0.65)),
+        url("https://asset.kompas.com/crops/V4z-LzDqSkyfMVSUUgbFEOSM-M8=/0x0:780x520/1200x800/data/photo/2019/06/13/1740880344.jpg");
+    background-color: #115e59; /* warna cadangan kalau gambar belum ada */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 4.5vw, 3.4rem);
+    line-height: 1.15;
+    max-width: 720px;
+}
+
+.hero p {
+    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    max-width: 600px;
+    color: #e6f4f1;
+}
+
+.hero a {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.hero a:first-of-type {
+    background-color: #f59e0b;
+    color: #1f2933;
+}
+
+.hero a:first-of-type:hover {
+    background-color: #d97706;
+    transform: translateY(-2px);
+}
+
+.hero a:last-of-type {
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    color: #ffffff;
+}
+
+.hero a:last-of-type:hover {
+    background-color: rgba(255, 255, 255, 0.28);
+}
+
+/* =========================
+   SECTION UMUM
+========================= */
+.jenis_wisata,
+.destinasi-unggulan,
+.lokasi-section,
+.jelajah-section {
+    padding: 64px 6%;
+}
+
+.destinasi-unggulan {
+    background-color: #eef5f2;
+}
+
+section h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+section > p {
+    color: #52606d;
+    max-width: 680px;
+    margin-bottom: 28px;
+}
+
+/* =========================
+   TOMBOL FILTER (VISUAL)
+========================= */
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    color: #334e48;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    border-color: #0f766e;
+    color: #0f766e;
+    background-color: #f0fdfa;
+}
+
+/* =========================
+   GRID KARTU WISATA
+========================= */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09);
+}
+
+.card-image {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #e2e8e5;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #0f766e;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.card-content {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.card-content h3 {
+    font-size: 1.15rem;
+    color: #0f172a;
+}
+
+.card-content p {
+    font-size: 0.92rem;
+    color: #475569;
+}
+
+.lokasi-teks {
+    font-size: 0.85rem;
+    color: #0f766e;
+    font-weight: 500;
+}
+
+.btn-maps {
+    display: inline-block;
+    margin-top: auto;
+    padding: 10px 14px;
+    text-align: center;
+    background-color: #0f766e;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn-maps:hover {
+    background-color: #115e59;
+}
+
+/* =========================
+   LOKASI & RUTE
+========================= */
+.rute-box {
+    background-color: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 14px;
+    padding: 28px;
+    max-width: 780px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.rute-box h3 {
+    font-size: 1.25rem;
+    margin-bottom: 14px;
+    color: #0f766e;
+}
+
+.rute-box ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #334155;
+}
+
+/* =========================
+   JELAJAHI SEKARANG (CTA)
+========================= */
+.jelajah-section {
+    background-color: #0f766e;
+    color: #ffffff;
+    text-align: center;
+}
+
+.jelajah-section h2 {
+    color: #ffffff;
+}
+
+.jelajah-section > p {
+    color: #d1fae5;
+    margin: 0 auto 28px;
+}
+
+.btn-cta,
+.btn-sekunder {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 6px;
+}
+
+.btn-cta {
+    background-color: #f59e0b;
+    color: #1f293b;
+}
