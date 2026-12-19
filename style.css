@@ -360,7 +360,8 @@ section > p {
 
 @media (max-width: 640px) {
     .navbar {
-        flex-direction: column;
+        /* flex-direction: column; */
+        display: flex;
         align-items: flex-start;
     }
 
